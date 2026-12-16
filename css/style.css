@@ -2306,13 +2306,6 @@ body {
     line-height: 1.5;
 }
 
-.review-date {
-    font-size: 12px;
-    color: var(--tg-theme-hint);
-    margin-top: 8px;
-}
-
-
 .navbar > .container {
     display: flex;
     align-items: center;
@@ -5145,12 +5138,6 @@ body.modal-open {
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-}
-
-.home-review-meta time {
-    color: var(--tg-theme-hint);
-    font-size: 0.8rem;
-    white-space: nowrap;
 }
 
 .home-review-rating {
