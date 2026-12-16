@@ -741,19 +741,12 @@ function initializeHomeReviews() {
             `<i class="bi ${index < review.rating ? 'bi-star-fill' : 'bi-star'}"></i>`
         ).join('');
 
-        const date = new Date(review.date).toLocaleDateString('en-US', {
-            day: 'numeric',
-            month: 'long',
-            year: 'numeric'
-        });
-
         return `
             <article class="home-review-slide">
                 <div class="home-review-card">
                     ${review.isDemo ? `<span class="badge bg-secondary mb-2">${isEnglishPage() ? 'Sample Review' : 'Демонстрационный отзыв'}</span>` : ''}
                     <div class="home-review-meta">
                         <strong>${review.author}</strong>
-                        <time datetime="${review.date}">${date}</time>
                     </div>
                     <div class="home-review-rating" aria-label="${isEnglishPage() ? `Rated ${review.rating} out of 5` : `Оценка ${review.rating} из 5`}">
                         ${stars}

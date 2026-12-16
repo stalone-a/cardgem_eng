@@ -120,7 +120,6 @@ function loadProductReviews() {
                 <span class="ms-2">${review.rating}/5</span>
             </div>
             <div class="review-text">${review.text}</div>
-            <div class="review-date">${formatDate(review.date)}</div>
         </div>
     `).join('');
 
